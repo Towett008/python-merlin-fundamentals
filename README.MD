@@ -131,3 +131,30 @@ Python treats everything  like an object
 2. Aggregation - one object contains another but both can exist independently
 3. Composition -  One object owns the other - no independent entity
 4. Inheritance - same explanation as from the 4 pillars of oop
+
+
+### Database
+- Stuctured collection of data that can be stored, managed and retrived effectively
+- ## Types of databases
+1. Relational Databases : store data in table (rows (records i.e objects ) ^ columns (field for the records/ atributes of the records))
+-Sqlite - development purposes (django by default) - file based
+- mySQL - XAMP (phptadmin) - mySQL workbench
+- PostgreSQL
+- Oracle
+- Microsoft SQL servers
+2. noSQL Database - store data in flexible formats like JSON - key and value pairs
+- mongoDB
+- Redia
+- Cassandra
+- Firebase google : Javacript (HTML, CSS AND Firebase)
+3. In Memory Database : store data in RAM, Super fast retrival
+- Redis
+- Memcached
+- Data structure i.e collection : dict, list, sets, tuples
+4. Time-series DB's
+5. Graph Database
+
+### SQL (Structured Query Language)
+- Language used to query (insert, update, delete, read - serach, sort, filter, aggregate) relational database (RDBS)
+- Write the querie using SQL commands
+- CRUD : create(to create a table ), Read  (read contents of the table), update(insert new records or edit existing records), Delete (Removes content from the DB table)
